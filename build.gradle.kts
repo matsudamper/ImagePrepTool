@@ -16,7 +16,7 @@ allprojects {
     apply(plugin = "dev.detekt")
 
     dependencies {
-        "detektPlugins"("io.nlopez.compose.rules:detekt:0.6.8")
+        "detektPlugins"("io.nlopez.compose.rules:detekt:0.6.10")
     }
 
     configure<dev.detekt.gradle.extensions.DetektExtension> {
