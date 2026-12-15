@@ -193,7 +193,7 @@ jobs:
       - name: Post sticky PR comment (artifacts)
         # 失敗時は投稿せず、前回成功時のコメントを残す
         if: steps.artifact_links.outputs.failed != 'true' && needs.build-linux.result == 'success'
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
         with:
           header: imagepreptool-artifacts
           recreate: true
